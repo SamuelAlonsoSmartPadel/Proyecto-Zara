@@ -1,0 +1,17 @@
+spring:
+  application:
+    name: ProyectoZara_SmartPadel
+
+  data:
+    mongodb:
+      uri: mongodb://admin:admin@localhost:27017/zara
+      auto-index-creation: false
+
+  docker:
+    compose:
+      enabled: true
+      file: file:docker-compose.yml
+      start:
+        command: up
+      stop:
+        command: down
